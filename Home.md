@@ -1,0 +1,2 @@
+
+This wiki contains the contents of the 2020 Open Source Hardware Weather Report, a collaboration between the [Engelberg Center on Innovation Law & Policy at NYU Law](https://www.law.nyu.edu/centers/engelberg) and the [Open Source Hardware Association](https://www.oshwa.org/) (OSHWA).  The full PDF version of the report can be found [here](https://www.law.nyu.edu/sites/default/files/2020_OSHW_Weather_Report.pdf).
